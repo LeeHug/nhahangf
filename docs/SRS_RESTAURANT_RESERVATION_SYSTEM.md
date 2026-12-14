@@ -4,7 +4,7 @@
 **Mã tài liệu:** SRS-LGB-2026-V3.1  
 **Phiên bản:** 3.1.0 (Production Baseline - Đồng bộ mã nguồn & kiểm toán bảo mật)  
 **Tác giả:** Senior Business Analyst & Senior Software Engineer  
-**Ngày cập nhật:** 15/11/2026  
+**Ngày cập nhật:** 8/10/2026  
 **Trạng thái:** Approved / Synchronized with Latest Codebase  
 
 ### Lịch sử phiên bản (Revision History)
@@ -13,7 +13,7 @@
 | **1.0.0** | 01/07/2026 | Khởi tạo đặc tả đặt bàn cơ bản và sơ đồ thực đơn. |
 | **2.0.0** | 10/07/2026 | Bổ sung JWT/Bcrypt, Conflict Detection Engine 120 phút, Finite State Machine và tích hợp kiểm thử tự động. |
 | **3.0.0** | 08/08/2026 | Đồng bộ hoàn toàn theo mã nguồn thực tế: tích hợp PostgreSQL + Drizzle ORM, RBAC Staff/Admin, tự hủy 120 phút, Sổ cái điểm thưởng, KDS 4 trạm, Kho BOM, CSAT/NPS. |
-| **3.1.0** | 15/11/2026 | Khắc phục & chuẩn hóa toàn diện theo kiểm toán QA/Security: khóa & lưu danh sách bàn ghép (`table_ids`), không fallback `BK-xxxx` khi server trả `4xx/5xx`, chống Mass Assignment khi đăng ký/đặt bàn, bắt buộc JWT khi tiêu điểm & xem sổ cái điểm, bắt buộc SĐT khi hủy đơn, kiểm tra món hợp lệ & hạn voucher (`SWEETWINE`), kiểm tra ngày lịch dương & giờ mở cửa `10:00–22:30`, đồng bộ JWT 24h, `401` vs `403`, `skipSuccessfulRequests` trên Rate Limit, email đặt bàn tùy chọn và tên/SĐT trùng khi đăng ký. |
+| **3.1.0** | 8/10/2026 | Khắc phục & chuẩn hóa toàn diện theo kiểm toán QA/Security: khóa & lưu danh sách bàn ghép (`table_ids`), không fallback `BK-xxxx` khi server trả `4xx/5xx`, chống Mass Assignment khi đăng ký/đặt bàn, bắt buộc JWT khi tiêu điểm & xem sổ cái điểm, bắt buộc SĐT khi hủy đơn, kiểm tra món hợp lệ & hạn voucher (`SWEETWINE`), kiểm tra ngày lịch dương & giờ mở cửa `10:00–22:30`, đồng bộ JWT 24h, `401` vs `403`, `skipSuccessfulRequests` trên Rate Limit, email đặt bàn tùy chọn và tên/SĐT trùng khi đăng ký. |
 
 ---
 
